@@ -18,8 +18,7 @@ The git filter-branch, on the other hand, can remove those files from all the pr
 
 Use the command
 
-git filter-branch --force --index-filter \
-  'git rm -r --cached --ignore-unmatch public/photos' \
+git filter-branch --force --index-filter 'git rm -r --cached --ignore-unmatch ****_public/photos_****' \
   --prune-empty --tag-name-filter cat -- --all
 After the filter branch is complete, verify that no unintended file was lost.
 
