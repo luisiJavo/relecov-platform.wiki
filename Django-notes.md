@@ -1,6 +1,8 @@
 > * ## Database
 ### Custom table name:
+
 We use **class Meta**
+
 class Caller(models.Model):
     name = models.CharField(max_length=60)
     version = models.CharField(max_length=20)
