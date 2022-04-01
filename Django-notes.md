@@ -1,6 +1,21 @@
+> ##  **Github**
+#### .gitignore:
+We have to include the next elements:
+
+```
+#
+migrations/
+static/
+virtualenv/
+manage.py
+
+```
+
+
+
 > ##  **Database**
 #### Custom table name:
-We use **class Meta**
+We use **class Meta:**
 
 ```
 class Caller(models.Model):
