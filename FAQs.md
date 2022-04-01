@@ -10,7 +10,7 @@
 ## **error: git rm - fatal: pathspec did not match any files**
 
 ### **Solution:**
-In your case, use git filter-branch instead of git rm.
+Use **git filter-branch** instead of git rm.
 
 git rm will delete the files in the sense that they will not be tracked by git anymore, but that does not remove the old commit objects corresponding to those images, and so you will still be stuck with pushing the earlier commits which correspond to 12GB of images.
 
