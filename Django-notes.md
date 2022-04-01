@@ -10,7 +10,7 @@ virtualenv/
 manage.py
 
 ```
-
+for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki/FAQs#error-git-rm---fatal-pathspec-did-not-match-any-files)
 
 
 > ##  **Database**
@@ -27,4 +27,4 @@ class Caller(models.Model):
         db_table = "Caller"
 
 ```
-problems to update project, 
+problems to update project, [see here](https://github.com/luisiJavo/relecov-platform/wiki/FAQs#error-git-rm---fatal-pathspec-did-not-match-any-files)
