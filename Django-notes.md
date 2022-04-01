@@ -1,0 +1,1 @@
+Some tricks about Django
