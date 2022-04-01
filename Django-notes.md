@@ -1,5 +1,6 @@
-> * ## Database
+> Database
 ### Custom table name:
+
 
 We use **class Meta**
 
