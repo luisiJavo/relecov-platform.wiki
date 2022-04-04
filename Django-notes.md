@@ -29,7 +29,7 @@ class Caller(models.Model):
 ```
 problems to update project, [see here](https://github.com/luisiJavo/relecov-platform/wiki/FAQs#error-git-rm---fatal-pathspec-did-not-match-any-files)
 
-> ##  **install packages**
+> ##  **Install packages from file**
 
 We use pip install -r conf/requirements.txt 
 
