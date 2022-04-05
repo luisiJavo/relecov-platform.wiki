@@ -37,5 +37,16 @@ problems to update project, [see here](https://github.com/luisiJavo/relecov-plat
 
 We use pip install -r conf/requirements.txt 
 
+> ##  **Admin site*
+
+python3 manage.py createsuperuser
+
+Into admin.py
+rom django.contrib import admin
+from .models import *
+
+# Register your models here.
+admin.site.register(Variant)
+
 
 
