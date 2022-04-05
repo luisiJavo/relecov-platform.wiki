@@ -37,7 +37,7 @@ problems to update project, [see here](https://github.com/luisiJavo/relecov-plat
 
 We use pip install -r conf/requirements.txt 
 
-> ##  **Admin site*
+> ##  *Admin site*
 
 python3 manage.py createsuperuser
 
@@ -48,5 +48,7 @@ from .models import *
 # Register your models here.
 admin.site.register(Variant)
 
-
+> ##  *Delete all registers into database*
+variants = Variant.objects.all()
+    variants.delete()
 
