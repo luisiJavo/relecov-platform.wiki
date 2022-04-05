@@ -45,7 +45,6 @@ Into admin.py
 rom django.contrib import admin
 from .models import *
 
-# Register your models here.
 admin.site.register(Variant)
 
 > ##  *Delete all registers into database*
