@@ -49,5 +49,6 @@ admin.site.register(Variant)
 
 > ##  *Delete all registers into database*
 variants = Variant.objects.all()
-    variants.delete()
+
+variants.delete()
 
