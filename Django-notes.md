@@ -32,7 +32,7 @@ class Caller(models.Model):
 
 ```
 problems to update project, [see here](https://github.com/luisiJavo/relecov-platform/wiki/FAQs#error-git-rm---fatal-pathspec-did-not-match-any-files)
-#### get name of columns
+#### Get name of columns
 > 
 ```
 fields_table = Variant._meta.get_fields()`
