@@ -41,7 +41,10 @@ column_names = [field.get_attname_column()[1] for field in fields_table]
 
 #returns a tuple[('id', 'id'),]The second element of the tuple is the actual name in the database.
 ```
+####  *Delete all registers into database*
+variants = Variant.objects.all()
 
+variants.delete()
 
 > ##  **Install packages from file**
 
@@ -57,8 +60,5 @@ from .models import *
 
 admin.site.register(Variant)
 
-> ##  *Delete all registers into database*
-variants = Variant.objects.all()
 
-variants.delete()
 
