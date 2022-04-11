@@ -12,9 +12,11 @@ manage.py
 ```
 for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki/FAQs#error-git-rm---fatal-pathspec-did-not-match-any-files)
 
-Añadir
-git remote add  upstream  git@github.com:BU-ISCIII/relecov-platform.git
-git pull upstream develop
+#### Add new repository
+
+`git remote add  upstream  git@github.com:BU-ISCIII/relecov-platform.git`
+
+`git pull upstream develop`
 
 
 > ##  **Database**
