@@ -68,6 +68,9 @@ class Caller(models.Model):
     def __str__(self):
         return "%s" % (self.name)
 
+    def get_version(self):
+        return "%s" % (self.version)
+
     objects = CallerManager()
 ```
 > ##  **Install packages from file**
