@@ -48,6 +48,28 @@ variants = Variant.objects.all()
 
 variants.delete()
 
+#### Class Manager:
+```
+#Caller Table
+class CallerManager(models.Manager):
+    def create_new_caller(self, data):
+        new_caller = self.create(name=data["name"], version=data['version'])
+        return new_caller
+
+class Caller(models.Model):
+    name = models.CharField(max_length=60)
+    version = models.CharField(max_length=20)
+    created_at = models.DateTimeField(auto_now_add=True, verbose_name=('created at'))
+    updated_at = models.DateTimeField(auto_now=True, verbose_name=('updated at'))
+
+    class Meta:
+        db_table = "Caller"
+
+    def __str__(self):
+        return "%s" % (self.name)
+
+    objects = CallerManager()
+```
 > ##  **Install packages from file**
 
 We use pip install -r conf/requirements.txt 
