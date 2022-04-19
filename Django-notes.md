@@ -91,7 +91,9 @@ admin.site.register(Variant)
 > ##  **Montar aplicacion Django en servidor**
 #### Pasos:
  - ssh -X dadmin@ddjango.isciiides.es
- - vamos a la carpeta raíz: cd /
+ - vamos a la carpeta /opt : cd /opt
+ - Clonamos el repositorio: $ sudo git clone https://github.com/BU-ISCIII/relecov-platform.git relecov-platform
+
 ```
 #
 migrations/
