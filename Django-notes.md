@@ -88,4 +88,15 @@ from .models import *
 admin.site.register(Variant)
 
 
+> ##  **Montar aplicacion Django en servidor**
+#### Pasos:
+ - ssh -X dadmin@ddjango.isciiides.es
+ - vamos a la carpeta raíz: cd /
+```
+#
+migrations/
+static/
+virtualenv/
+manage.py
 
+```
