@@ -141,7 +141,7 @@ mysql -u relecov -p -h dmysqlps.isciiides.es  (-h host remoto)
 
 ```  ```
 Rutinas diarias:
- - ignorar cambios(git toma el cambio de fecha com cambio)
+ - ignorar cambios(git toma el cambio de fecha como un _"cambio"_)
  - git pull
  - ejecutamos script: sudo bash /scripts/hardening.sh
 
