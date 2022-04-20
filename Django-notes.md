@@ -105,5 +105,12 @@ admin.site.register(Variant)
    ```cd /opt/relecov-platform```    
 
    ```sudo /opt/python/3.9.6/bin/virtualenv --python=/opt/python/3.9.6/bin/python3.9 virtualenv```
+arrancar aplicación ./manage.py runserver
+realizar migraciones:  ./manage.py makemigrations  y  ./manage.py migrate 
 
+```  ```
+Rutinas diarias:
+ - ignorar cambios(git toma el cambio de fecha com cambio)
+ - git pull
+ - ejecutamos script: sudo bash /scripts/hardening.sh
 
