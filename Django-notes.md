@@ -94,11 +94,13 @@ admin.site.register(Variant)
    ```
    $ ssh -X dadmin@ddjango.isciiides.es
    ```
- - vamos a la carpeta /opt : ```cd /opt```
- - Clonamos el repositorio: ```$ sudo git clone https://github.com/BU-ISCIII/relecov-platform.git relecov-platform```
+ - vamos a la carpeta /opt : 
+   ```cd /opt```
+ - Clonamos el repositorio: 
+   ```$ sudo git clone https://github.com/BU-ISCIII/relecov-platform.git relecov-platform```
  - Creamos entorno virtual: 
 ```cd /opt/relecov-platform    
-sudo /opt/python/3.9.6/bin/virtualenv --python=/opt/python/3.9.6/bin/python3.9 virtualenv```
+   sudo /opt/python/3.9.6/bin/virtualenv --python=/opt/python/3.9.6/bin/python3.9 virtualenv```
 
 ```
 #
