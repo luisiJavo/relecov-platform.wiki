@@ -125,6 +125,10 @@ usermod -a -G bioinfo www-data
 arrancar aplicación ./manage.py runserver
 realizar migraciones:  ./manage.py makemigrations  y  ./manage.py migrate 
 
+Accedemos a la base de datos para comprobar acciones realizadas:
+mysql -u relecov -p -h dmysqlps.isciiides.es  (-h host remoto)
+
+
 ```  ```
 Rutinas diarias:
  - ignorar cambios(git toma el cambio de fecha com cambio)
