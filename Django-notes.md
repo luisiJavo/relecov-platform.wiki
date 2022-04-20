@@ -124,6 +124,14 @@ usermod -a -G bioinfo www-data
 
 arrancar aplicación ./manage.py runserver
 realizar migraciones:  ./manage.py makemigrations  y  ./manage.py migrate 
+La primera migración se creanlas tablas de Django:
+![image](https://user-images.githubusercontent.com/94523342/164199968-b236aaf2-ec29-492a-a20d-b4d12445452d.png)
+
+Para crear las tablas que hemos elaborado para la aplicacion realizamos otro migracion especificando la aplicación que queramos:
+- $ ./manage.py makemigrations **relecov_core**
+![image](https://user-images.githubusercontent.com/94523342/164200773-e7d045b9-1f8e-4594-9fbf-6654eb33b8d8.png)
+
+
 
 Accedemos a la base de datos para comprobar acciones realizadas:
 mysql -u relecov -p -h dmysqlps.isciiides.es  (-h host remoto)
