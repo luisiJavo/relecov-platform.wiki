@@ -105,6 +105,23 @@ admin.site.register(Variant)
    ```cd /opt/relecov-platform```    
 
    ```sudo /opt/python/3.9.6/bin/virtualenv --python=/opt/python/3.9.6/bin/python3.9 virtualenv```
+
+Create django User
+Create user ‘django’ and group ‘bioinfo’.
+
+useradd django
+groupadd bioinfo
+Add django and apache user to bioinfo group.
+
+For CentOS :
+
+usermod -a -G bioinfo django
+usermod -a -G bioinfo apache
+For Ubuntu :
+
+usermod -a -G bioinfo django
+usermod -a -G bioinfo www-data
+
 arrancar aplicación ./manage.py runserver
 realizar migraciones:  ./manage.py makemigrations  y  ./manage.py migrate 
 
