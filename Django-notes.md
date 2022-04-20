@@ -100,16 +100,10 @@ admin.site.register(Variant)
  - Clonamos el repositorio:
  
    ```$ sudo git clone https://github.com/BU-ISCIII/relecov-platform.git relecov-platform```
- - Creamos entorno virtual:
+ - Creamos entorno virtual dentro de nuestra carpeta de proyecto:
  
-```cd /opt/relecov-platform    
-   sudo /opt/python/3.9.6/bin/virtualenv --python=/opt/python/3.9.6/bin/python3.9 virtualenv```
+   ```cd /opt/relecov-platform```    
 
-```
-#
-migrations/
-static/
-virtualenv/
-manage.py
+   ```sudo /opt/python/3.9.6/bin/virtualenv --python=/opt/python/3.9.6/bin/python3.9 virtualenv```
 
-```
+
