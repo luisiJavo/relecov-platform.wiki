@@ -26,7 +26,7 @@ import pdb; pdb.set_trace()
 
 
 #### User Control
-> ## request.session
+> ##### request.session
 ```
 # Set a session value:
 request.session["fav_color"] = "blue"
@@ -43,7 +43,7 @@ if "fav_color" in request.session:
     ...
 ```
 
-> ## user auth:
+> ##### user auth:
 ```
 user=auth.authenticate(
             username=request.user.username,
