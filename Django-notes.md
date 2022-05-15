@@ -18,6 +18,11 @@ for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki
 
 `git pull upstream develop`
 
+> ## **Notes**
+#### Set Trace
+```
+import pdb; pdb.set_trace()
+```
 
 > ##  **Database**
 #### Custom table name:
