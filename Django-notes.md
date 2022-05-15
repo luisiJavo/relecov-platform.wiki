@@ -23,6 +23,14 @@ for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki
 ```
 import pdb; pdb.set_trace()
 ```
+#### user auth:
+```
+user=auth.authenticate(
+            username=request.user.username,
+            password=request.user.password,
+        ),
+```
+
 #### User Control
 > request.session
 ```
@@ -97,13 +105,7 @@ class Caller(models.Model):
 
     objects = CallerManager()
 ```
-#### user auth:
-```
-user=auth.authenticate(
-            username=request.user.username,
-            password=request.user.password,
-        ),
-```
+
 > ##  **Install packages from file**
 
 We use pip install -r conf/requirements.txt 
