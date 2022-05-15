@@ -75,6 +75,13 @@ class Caller(models.Model):
 
     objects = CallerManager()
 ```
+#### user auth:
+```
+user=auth.authenticate(
+            username=request.user.username,
+            password=request.user.password,
+        ),
+```
 > ##  **Install packages from file**
 
 We use pip install -r conf/requirements.txt 
