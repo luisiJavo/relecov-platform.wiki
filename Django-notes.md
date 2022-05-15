@@ -23,13 +23,7 @@ for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki
 ```
 import pdb; pdb.set_trace()
 ```
-#### user auth:
-```
-user=auth.authenticate(
-            username=request.user.username,
-            password=request.user.password,
-        ),
-```
+
 
 #### User Control
 > request.session
@@ -49,6 +43,15 @@ if "fav_color" in request.session:
     ...
 ```
 
+> user auth:
+```
+user=auth.authenticate(
+            username=request.user.username,
+            password=request.user.password,
+        ),
+```
+
+>
 > ##  **Database**
 #### Custom table name:
 We use **class Meta:**
