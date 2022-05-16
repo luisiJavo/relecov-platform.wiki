@@ -124,7 +124,7 @@ from .models import *
 admin.site.register(Variant)
 
 > ## Templates
-#### Dictionay content.
+#### Load Dictionay content in template.
 ```
 {% for item in sample_recorded.sample %}
             {% if "date" in item.Format %}
