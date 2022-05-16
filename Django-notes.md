@@ -123,6 +123,17 @@ from .models import *
 
 admin.site.register(Variant)
 
+> ## Templates
+#### Dictionay content.
+```
+{% for item in sample_recorded.sample %}
+            {% if "date" in item.Format %}
+                { type: 'calendar', title: "{{item.Label}}", width:280 },
+            {% else %}
+                { type: 'text', title: "{{item.Label}}", width:280 },
+            {% endif %}
+        {% endfor %}
+```
 
 > ##  **Montar aplicacion Django en servidor**
 #### Pasos a seguir:
