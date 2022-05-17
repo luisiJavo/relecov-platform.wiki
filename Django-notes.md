@@ -134,6 +134,12 @@ admin.site.register(Variant)
             {% endif %}
         {% endfor %}
 ```
+```
+{% for key, value in request.session.pending_data_list.items %}
+     {{ key }} : {{value}}
+{% endfor %}     
+
+```
 
 > ##  **Montar aplicacion Django en servidor**
 #### Pasos a seguir:
