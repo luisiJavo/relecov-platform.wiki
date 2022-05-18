@@ -23,6 +23,7 @@ for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki
 ```
 import pdb; pdb.set_trace()
 ```
+press 'q' to quit
 
 
 #### User Control
