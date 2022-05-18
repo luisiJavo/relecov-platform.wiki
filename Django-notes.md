@@ -85,6 +85,7 @@ variants = Variant.objects.all()
 variants.delete()
 
 #### Class Manager:
+Use => Caller.objects.create_new_sample(data=data_sample)
 ```
 #Caller Table
 class CallerManager(models.Manager):
