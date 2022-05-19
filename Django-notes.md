@@ -19,6 +19,47 @@ for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki
 `git pull upstream develop`
 
 > ## **Notes**
+#### Read JSON
+```
+na_json_data = json.loads(request.POST["table_data"])
+def process_rows_in_json(na_json_data):
+    """
+    This function:
+     - checks that the first field is not empty, then
+        - checks that the rest of the fields are not empty:
+            1. If it finds one, it enters it in the "wrong_rows" list.
+            2. If not empty fields, it enters it in the "complete_rows" list
+
+    returns a dictionary: 
+        process_rows["wrong_rows"] = wrong_rows
+        process_rows["complete_rows"] = complete_rows 
+
+    """
+    wrong_rows = []
+    complete_rows = []
+    process_rows = {}
+
+    for row in na_json_data:
+        if row[0] == "":
+            continue
+
+        # check if all fields are completed
+        for field in range(len(row)):
+            if row[field] == "":
+                wrong_rows.append(row)
+                break
+
+        if "" not in row:
+            complete_rows.append(row)
+
+        process_rows["wrong_rows"] = wrong_rows
+        process_rows["complete_rows"] = complete_rows
+
+    return process_rows
+
+
+```
+
 #### Set Trace
 ```
 import pdb; pdb.set_trace()
