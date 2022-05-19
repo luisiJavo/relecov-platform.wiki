@@ -114,9 +114,15 @@ problems to update project, [see here](https://github.com/luisiJavo/relecov-plat
 for field in Model._meta.fields:
     field.get_attname_column()
 ```
-fields_table = Variant._meta.get_fields()`
-  
-column_names = [field.get_attname_column()[1] for field in fields_table]
+def sample_table_columns_names():
+    """
+    This function returns a list containing the names of the columns of the Sample table 
+    """
+    sample_table_columns_names = []
+    for field in Sample._meta.fields:
+        sample_table_columns_names.append(field.get_attname_column()[1])
+
+    return sample_table_columns_names
 
 #returns a tuple[('id', 'id'),]The second element of the tuple is the actual name in the database.
 ```
