@@ -111,6 +111,13 @@ class Caller(models.Model):
     objects = CallerManager()
 ```
 
+#### Update a value
+```
+sample = Sample.objects.get(id=sample_id)
+        sample.sequencing_date = dat[1]
+        sample.save()
+```
+
 > ##  **Install packages from file**
 
 We use pip install -r conf/requirements.txt 
