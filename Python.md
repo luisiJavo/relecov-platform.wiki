@@ -3,16 +3,21 @@
 #### install relecov-tools
  > from test repository
 >>1º install manually the next depencencies:
-paramiko
-click
-questionary
-ena-upload-cli
-yaml
+* paramiko 2.11.0
+* click
+* questionary
+* ena-upload-cli
+* yaml (pip install pyyaml)
 
 >>2º execute the next command
 ```pip install -i https://test.pypi.org/simple/ relecov-tools ```
-
-
+>>>ERROR uninstalling paramiko 2.6.0
+```
+PermissionError: [Errno 13] Permission denied: 'hostkeys.py'
+PermissionError: [Errno 13] Permission denied: '/usr/lib/python3/dist-packages/paramiko' -> '/tmp/pip-uninstall-bhm8hv9k'
+```
+Solution:
+ delete manually 2 files: paramiko and paramiko-egg from '/usr/lib/python3/dist-packages/paramiko'.using rm ```-rf dirname```
 #### list installed packages
 #### uninstall packages
 ```
