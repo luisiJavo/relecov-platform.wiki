@@ -18,6 +18,9 @@ PermissionError: [Errno 13] Permission denied: '/usr/lib/python3/dist-packages/p
 ```
 Solution:
  delete manually 2 files: paramiko and paramiko-egg from '/usr/lib/python3/dist-packages/paramiko'.using net command ```rm -rf dirname```
+>>>>ERROR: django-plotly-dash 1.6.6 has requirement dash<1.21.0,>=1.11, but you'll have dash 2.3.1 which is incompatible.
+
+
 #### list installed packages
 #### uninstall packages
 ```
