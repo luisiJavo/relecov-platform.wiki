@@ -1,3 +1,22 @@
+> ## pip
+#### install packages
+#### install relecov-tools
+ > from test repository
+>>1º install manually the next depencencies:
+paramiko
+click
+questionary
+ena-upload-cli
+yaml
+
+>>2º execute the next command
+```pip install -i https://test.pypi.org/simple/ relecov-tools ```
+
+
+#### list installed packages
+#### uninstall packages
+```
+
 > ## Read excel file with xlrd
 ```
 """
