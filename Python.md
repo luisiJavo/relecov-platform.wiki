@@ -17,7 +17,7 @@ PermissionError: [Errno 13] Permission denied: 'hostkeys.py'
 PermissionError: [Errno 13] Permission denied: '/usr/lib/python3/dist-packages/paramiko' -> '/tmp/pip-uninstall-bhm8hv9k'
 ```
 Solution:
- delete manually 2 files: paramiko and paramiko-egg from '/usr/lib/python3/dist-packages/paramiko'.using net command ```rm -rf dirname```
+ delete manually 2 files: paramiko and paramiko-egg from '/usr/lib/python3/dist-packages/paramiko'.using the next command: 
 ```
 sudo rm -rf paramiko-2.6.0.egg-info/
 sudo rm -rf paramiko
