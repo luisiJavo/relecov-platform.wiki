@@ -3,11 +3,13 @@
 #### install relecov-tools
  > from test repository
 >>1º install manually the next depencencies:
-* paramiko 2.11.0
+* paramiko==2.11.0
 * click
 * questionary
 * ena-upload-cli
 * yaml (pip install pyyaml)
+* requests==2.27.1
+* rich>=10.0.0
 
 >>2º execute the next command
 ```pip install -i https://test.pypi.org/simple/ relecov-tools ```
