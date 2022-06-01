@@ -1,5 +1,19 @@
 > ## Error console
 ```
+pip install rich
+```
+```
+import rich
+```
+```
+stderr = rich.console.Console(
+    stderr=True,
+    style="dim",
+    highlight=False,
+    force_terminal=relecov_tools.utils.rich_force_colors(),
+)
+```
+```
  stderr.print("[red]Incorrect Format, fields don't have the same order")
  sys.exit(1)
 
