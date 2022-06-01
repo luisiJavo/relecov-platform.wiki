@@ -1,4 +1,10 @@
 > ## pip
+#### Error console
+```
+ stderr.print("[red]Incorrect Format, fields don't have the same order")
+ sys.exit(1)
+
+```
 #### install packages
 #### install relecov-tools
  > from test repository
