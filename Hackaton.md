@@ -4,11 +4,25 @@
 * Activamos entorno virtual:
 `conda activate my_env`
 
-* En relecov-platform, dentro de la aplicación relecov_dashboard, en la carpeta templates/relecov_dashboard creamos 4 nuevos templates:
-1.  hackaton_group1.html
-2.  hackaton_group2.html
-3.  hackaton_group3.html
-4.  hackaton_group4.html
+* En relecov-platform, dentro de la aplicación relecov_dashboard, en la carpeta templates/relecov_dashboard creamos 1 nuevo template:
+1.  hackaton_group1.html, con el siguiente contenido:
+```
+{% extends 'relecov_core/base.html' %}
+
+{% load static %}
+{%load plotly_dash%}
+
+{% block content %}
+<br><br><br><br>
+  <div class="container d-flex flex-column text-center">
+        {% include "relecov_dashboard/variantSideBar2.html" %}
+    </div>
+        <br>
+        <div class="container-fluid d-flex flex-column" style="width:auto;margin-left: 17%;">
+            {% plotly_app name="needle_plot" ratio=1 %}
+        </div>
+{% endblock %}
+```
 
 
 ![image](https://user-images.githubusercontent.com/94523342/174872045-2f737243-8c9e-4f81-8c48-993327d6782b.png)
