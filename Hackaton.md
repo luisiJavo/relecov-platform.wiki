@@ -14,9 +14,11 @@
 ![image](https://user-images.githubusercontent.com/94523342/174872045-2f737243-8c9e-4f81-8c48-993327d6782b.png)
 
 * Creamos las vistas dentro de la aplicación relecov_dashboard, archivo views.py 
-`from django.shortcuts import render
+```
+from django.shortcuts import render
 
 def hackaton_group1(request):
-    return render(request, "relecov_dashboard/hackaton_group1.html")`
+    return render(request, "relecov_dashboard/hackaton_group1.html")
+```
 
 
