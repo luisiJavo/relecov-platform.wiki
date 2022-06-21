@@ -37,3 +37,4 @@ urlpatterns = [
     path("django_plotly_dash/", include("django_plotly_dash.urls")),
 ]
 ```
+Nuestra url quedará definida de esta manera http://127.0.0.1:8000/dashboard/hackatonGroup1
