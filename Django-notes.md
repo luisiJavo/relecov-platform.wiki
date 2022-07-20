@@ -18,6 +18,16 @@ for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki
 
 `git pull upstream develop`
 
+#### My laptop doesn't update new contents
+```
+git stash # Guarda el estado actual de los archivos
+git pull origin master # sincroniza con los cambios en el remoto
+git stash pop # Aplica los cambios guardados anteriormente
+git add -A # Prepara los archivos para el commit
+git commit -m "Nuevo commit en ordenador 2" # Crea el commit
+git pull origin master # Sube el nuevo commit al remoto
+```
+
 > ## **Notes**
 #### Read JSON
 ```
@@ -253,4 +263,6 @@ Rutinas diarias:
  - ignorar cambios(git toma el cambio de fecha como un _"cambio"_)
  - git pull
  - ejecutamos script: sudo bash /scripts/hardening.sh
+
+
 
