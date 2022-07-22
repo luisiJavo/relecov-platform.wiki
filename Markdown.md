@@ -1,3 +1,4 @@
+```
 def generate_html_from_markdown_file(markdown_file):
     html = ""
     try:
@@ -12,3 +13,4 @@ def generate_html_from_markdown_file(markdown_file):
         return "ERROR FILE NOT FOUND"
 
     return html
+```
