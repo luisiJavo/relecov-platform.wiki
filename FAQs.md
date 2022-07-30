@@ -7,6 +7,14 @@
     $ apt-get install default-libmysqlclient-dev
     $ pip install mysqlclient
 
+## **error with mod_wsgi**
+
+### **Solution:**
+    $ sudo apt-get install default-libmysqlclient-dev
+    
+
+sudo apt-get install default-libmysqlclient-dev
+
 ## **error: git rm - fatal: pathspec did not match any files**
 
 ### **Solution:**
