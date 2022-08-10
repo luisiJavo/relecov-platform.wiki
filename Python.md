@@ -77,10 +77,10 @@ sudo rm -rf paramiko
 
 > ##  **Text Format**
 #### text.format() 
-```
+
 text = "record = {}(lineage = 'linage.bueno',)record.save()"
         text.format(table_name)
-```
+
 
 > ## **Formating Dates** 
 #### Converting string into to datetime
