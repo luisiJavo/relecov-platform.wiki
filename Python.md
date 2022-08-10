@@ -46,9 +46,9 @@ Solution:
 sudo rm -rf paramiko-2.6.0.egg-info/
 sudo rm -rf paramiko
 ```
->>>>ERROR: django-plotly-dash 1.6.6 has requirement dash<1.21.0,>=1.11, but you'll have dash 2.3.1 which is incompatible.
->>>>ERROR: Could not find a version that satisfies the requirement requests==2.27.1 (from relecov-tools) (from versions: 2.5.4.1)
->>>>ERROR: No matching distribution found for requests==2.27.1 (from relecov-tools)
+ERROR: django-plotly-dash 1.6.6 has requirement dash<1.21.0,>=1.11, but you'll have dash 2.3.1 which is incompatible.
+ERROR: Could not find a version that satisfies the requirement requests==2.27.1 (from relecov-tools) (from versions: 2.5.4.1)
+ERROR: No matching distribution found for requests==2.27.1 (from relecov-tools)
 
 #### list installed packages
 #### uninstall packages
@@ -68,7 +68,8 @@ sudo rm -rf paramiko
     #    print(type(sh.row(rx)))
     print(type(sh.row(0)))
     print(sh.row(0))
-    sample_recorded["Process"] = "File Upload"```
+    sample_recorded["Process"] = "File Upload"
+```
 
 > ##  **Text Format**
 #### text.format() 
