@@ -82,3 +82,5 @@ sudo rm -rf paramiko
 text = "record = {}(lineage = 'linage.bueno',)record.save()"
         text.format(table_name)
 ```
+
+> ## Formating Dates 
