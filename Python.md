@@ -79,7 +79,8 @@ text = "record = {}(lineage = 'linage.bueno',)record.save()"
 
 > ## **Formating Dates** 
 #### Converting string into to datetime
-
+```
 from datetime import datetime
  received_date = "2022-07-21 14:38:36.408"
 date_object = datetime.strptime(received_date, "%Y-%m-%d %H:%M:%S.%f")
+```
