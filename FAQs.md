@@ -10,7 +10,7 @@
 ## **error with mod_wsgi**
 
 ### **Solution:**
-    $ sudo apt-get install default-libmysqlclient-dev
+    $ sudo apt-get install apache2-dev
     
 
 
