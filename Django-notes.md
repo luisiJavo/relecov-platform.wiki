@@ -13,7 +13,6 @@ manage.py
 for fixed problems [see here](https://github.com/luisiJavo/relecov-platform/wiki/FAQs#error-git-rm---fatal-pathspec-did-not-match-any-files)
 #### Create and add new ssh key
 
-#### Add new repository
 ```
 ssh-keygen -t ed25519 -C "luis.aranda.lillo@gmail.com"
 
@@ -23,6 +22,8 @@ ssh-add /home/birbi/.ssh/id_ed25519
 
 cat /home/birbi/.ssh/id_ed25519.pub
 ```
+
+#### Add new repository
 
 `git remote add  upstream  git@github.com:BU-ISCIII/relecov-platform.git`
 
