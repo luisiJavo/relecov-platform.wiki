@@ -13,7 +13,6 @@
     $ sudo apt-get install default-libmysqlclient-dev
     
 
-sudo apt-get install default-libmysqlclient-dev
 
 ## **error: git rm - fatal: pathspec did not match any files**
 
