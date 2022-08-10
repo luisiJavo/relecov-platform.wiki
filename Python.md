@@ -52,7 +52,7 @@ sudo rm -rf paramiko
 
 #### list installed packages
 #### uninstall packages
-```
+
 
 > ## Read excel file with xlrd
 ```# read excel file xlrd example
