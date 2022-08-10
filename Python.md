@@ -55,9 +55,7 @@ sudo rm -rf paramiko
 ```
 
 > ## Read excel file with xlrd
-```
-"""
-    # read excel file xlrd example
+```# read excel file xlrd example
     book = xlrd.open_workbook(
         "documents/metadata/2022_05_08/METADATA_LAB_RESPIRATORIOS_V2.xlsx"
     )
@@ -70,10 +68,7 @@ sudo rm -rf paramiko
     #    print(type(sh.row(rx)))
     print(type(sh.row(0)))
     print(sh.row(0))
-    sample_recorded["Process"] = "File Upload"
-    """
-
-```
+    sample_recorded["Process"] = "File Upload"```
 
 > ##  **Text Format**
 #### text.format() 
