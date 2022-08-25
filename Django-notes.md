@@ -39,15 +39,7 @@ git commit -m "Nuevo commit en ordenador 2" # Crea el commit
 git pull origin master # Sube el nuevo commit al remoto
 ```
 
-#### Load json file directly in database:
 
-```
-para que django lo meta en base de datos.
-./manage.py dumpdata relecov_core.SampleState --indent 4 --natural-foreign > conf/sample_state.json
-despues con
-./manage.py loaddata con/sample_state.json
-te lo carga en la base de datos
-```
 
 > ## **Notes**
 #### Read JSON
@@ -187,6 +179,16 @@ class Caller(models.Model):
         return "%s" % (self.version)
 
     objects = CallerManager()
+```
+
+#### Load json file directly in database:
+
+```
+para que django lo meta en base de datos.
+./manage.py dumpdata relecov_core.SampleState --indent 4 --natural-foreign > conf/sample_state.json
+despues con
+./manage.py loaddata con/sample_state.json
+te lo carga en la base de datos
 ```
 
 #### Update a value
