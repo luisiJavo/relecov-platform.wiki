@@ -118,6 +118,21 @@ user=auth.authenticate(
 
 >
 > ##  **Database**
+#### Including MySQL in a django project
+We include in settings.py the next code:
+´´´
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.mysql",
+        "USER": "birbigaming",
+        "PASSWORD": "0xfa0xff",
+        "PORT": "3306",
+        "NAME": "relecov",
+    }
+}
+´´´
+
+
 #### Custom table name:
 We use **class Meta:**
 
