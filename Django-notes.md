@@ -120,7 +120,7 @@ user=auth.authenticate(
 > ##  **Database**
 #### Including MySQL in a django project
 We include in settings.py the next code:
-´´´
+```
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
@@ -130,7 +130,7 @@ DATABASES = {
         "NAME": "relecov",
     }
 }
-´´´
+```ssssssssssssssssssssssssssssssssssssss
 
 
 #### Custom table name:
