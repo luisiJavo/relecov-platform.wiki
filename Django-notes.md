@@ -124,10 +124,10 @@ We include in settings.py the next code:
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
-        "USER": "birbigaming",
-        "PASSWORD": "0xfa0xff",
+        "USER": "username",
+        "PASSWORD": "password",
         "PORT": "3306",
-        "NAME": "relecov",
+        "NAME": "db_name",
     }
 }
 ```
