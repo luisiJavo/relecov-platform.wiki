@@ -130,7 +130,7 @@ DATABASES = {
         "NAME": "relecov",
     }
 }
-```ssssssssssssssssssssssssssssssssssssss
+```
 
 
 #### Custom table name:
